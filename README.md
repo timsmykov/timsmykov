@@ -19,6 +19,9 @@ A bilingual consulting website that helps companies, researchers and research te
 ### [MCP Lifecycle](https://github.com/timsmykov/mcp-lifecycle-case-study)
 A transport extracted from an OpenBot integration: discover tools without immediately starting a backend, keep client sessions separate and avoid replaying uncertain writes. [Read the case](https://github.com/timsmykov/mcp-lifecycle-case-study#the-problem).
 
+### [Personal Health System](https://github.com/timsmykov/personal-health-case-study)
+A personal AI system for nutrition, Oura reviews, and source-linked medical reference lookup. The case covers versioned data, deterministic portion calculations, and verification in the live agent workflow. [Try the portion demo](https://github.com/timsmykov/personal-health-case-study#try-the-portion-demo).
+
 ### [Founder Systems](https://github.com/timsmykov/founder-systems)
 An interactive research library for exploring how founders build companies, with original quotations, source context and carefully qualified comparisons. [Open the library](https://founder-systems.timsmykov.chatgpt.site/) · [Explore the research-derived skills](https://github.com/timsmykov/founder-lenses).
 
