@@ -8,7 +8,7 @@ I build AI automations that fit into real work: searchable knowledge bases, agen
 - **[Career Scout](https://github.com/timsmykov/career-scout)** — an open-source Python tool that collects full job listings, resumes interrupted runs with SQLite, and checks model assessments against the original listings. [English overview](https://github.com/timsmykov/career-scout/blob/main/README.en.md)
 - **[Veracto agent team](https://github.com/Veracto/openbot-team-case)** — how our team uses specialized OpenBot agents to hand off meeting notes, CRM updates and research, with people responsible for review and publication.
 - **[G&L Professional](https://github.com/timsmykov/gl-professional-showcase)** — I built an Astro/Vue site, a Telegram bot and a FastAPI/PostgreSQL backend for bookings, orders and webinar access. [Interactive walkthrough](https://timsmykov.github.io/gl-professional-showcase/)
-- **[NeuroAtlas](https://github.com/timsmykov/neuroatlas-case-study)** — I built an offline 3D atlas of the brain and spine with linked MRI slices and a structural connectivity viewer. [Follow a finger movement from cortex to spinal cord](https://github.com/timsmykov/neuroatlas-case-study#what-happens-when-you-move-a-finger).
+- **[NeuroAtlas](https://github.com/timsmykov/neuroatlas-case-study)** — I built a 3D atlas of the brain and spine with linked MRI slices and a 414-region connectivity graph. [Open the live demo](https://neuroatlas-pearl.vercel.app/) · [Follow a finger movement from cortex to spinal cord](https://neuroatlas-pearl.vercel.app/#activity=2&step=0)
 
 ## More work
 
