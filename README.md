@@ -4,6 +4,8 @@ Can an AI agent get better at learning from its own mistakes? I’m interested i
 
 [Personal site](https://timsmykov.vercel.app/) · [NeuroAtlas demo](https://neuroatlas-pearl.vercel.app/) · [Hermes Agent contribution](https://github.com/NousResearch/hermes-agent/pull/110332)
 
+![A sphere, a stack of documents, a feedback loop and three data clusters, drawn with dots](assets/research-strip.svg)
+
 ## Selected work
 
 **[NeuroAtlas](https://github.com/timsmykov/neuroatlas-case-study)** · I built this atlas to study neuroscience and cognitive science. Explore 414 brain regions on linked MRI slices and a 3D model, or [follow a finger movement from the cortex to the spinal cord](https://neuroatlas-pearl.vercel.app/#activity=2&step=0).
